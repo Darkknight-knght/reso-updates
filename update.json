@@ -1,0 +1,14 @@
+{
+  "versionCode": 3,
+  "versionName": "2.2",
+  "date": "2026-12-10",
+  "apk": "https://github.com/Darkknight-knght/reso-updates/releases/download/v2.2/ResoMusic.apk",
+  "size": 6040313,
+  "sha256": "072EB6D810409FD6A60E2542FEFB82A1BFBC3667D31E16ACFD676D4FCA8E9420",
+  "minSdk": 26,
+  "notes": [
+    "New iOS Glassmorphism, Night and Lo-Fi Lyric Video effects",
+    "Custom background gallery photo picker",
+    "Added automatic in-app updates"
+  ]
+}
