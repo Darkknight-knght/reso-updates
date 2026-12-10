@@ -1,13 +1,13 @@
 {
-  "versionCode": 4,
-  "versionName": "2.5",
+  "versionCode": 5,
+  "versionName": "2.6",
   "date": "2026-12-10",
-  "apk": "https://github.com/Darkknight-knght/reso-updates/releases/download/v2.5/ResoMusic.apk",
-  "size": 6060925,
-  "sha256": "92FB7FC87514861202FFB9172B44D0955EF8D48A4BCB0A18E48F9838301CB4ED",
+  "apk": "https://github.com/Darkknight-knght/reso-updates/releases/download/v2.6/ResoMusic.apk",
+  "size": 6077905,
+  "sha256": "28da3cf91d415cf77c49dc5e963542d4a477fa00750ce2624afcfd29509871be",
   "minSdk": 26,
   "notes": [
-    "App icon & logo color customization in Settings",
-    "Seamless in-app auto updates enabled"
+    "Slowed + reverb now appears after Flat in Sound Effects.",
+    "Lyric videos now include sound effects with synchronized lyrics."
   ]
 }
