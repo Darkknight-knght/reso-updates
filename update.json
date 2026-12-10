@@ -3,10 +3,11 @@
   "versionName": "2.5",
   "date": "2026-12-10",
   "apk": "https://github.com/Darkknight-knght/reso-updates/releases/download/v2.5/ResoMusic.apk",
-  "size": 6060513,
-  "sha256": "2EF1BAD2DB71CDF09D12EA1ABE7FC7A54698E73082637763A8DAFF37CE28186E",
+  "size": 6060925,
+  "sha256": "92FB7FC87514861202FFB9172B44D0955EF8D48A4BCB0A18E48F9838301CB4ED",
   "minSdk": 26,
   "notes": [
-    "Change app logo and home screen icon colours from Settings"
+    "App icon & logo color customization in Settings",
+    "Seamless in-app auto updates enabled"
   ]
 }
