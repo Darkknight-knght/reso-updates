@@ -1,13 +1,22 @@
-{
-  "versionCode": 5,
-  "versionName": "2.6",
-  "date": "2026-12-10",
-  "apk": "https://github.com/Darkknight-knght/reso-updates/releases/download/v2.6/ResoMusic.apk",
-  "size": 6077905,
-  "sha256": "28da3cf91d415cf77c49dc5e963542d4a477fa00750ce2624afcfd29509871be",
-  "minSdk": 26,
-  "notes": [
-    "Slowed + reverb now appears after Flat in Sound Effects.",
-    "Lyric videos now include sound effects with synchronized lyrics."
-  ]
+$apk = Get-Item ".\output\ResoMusic.apk"
+$hash = (Get-FileHash $apk.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+$update = [ordered]@{
+  versionCode = 6
+  versionName = "2.7"
+  date = (Get-Date -Format "yyyy-MM-dd")
+  apk = "https://github.com/Darkknight-knght/reso-updates/releases/download/v2.7/ResoMusic.apk"
+  size = $apk.Length
+  sha256 = $hash
+  minSdk = 26
+  notes = @(
+    "Lyric Quote Stories: Export 9:16 high-quality cards directly to WhatsApp & Instagram Stories."
+    "Floating Lyrics: Real-time transparent floating lyrics widget over other apps."
+    "Live Speed & Pitch: Interactive sliders (0.5x - 2.0x) directly in Now Playing."
+    "Fluid Canvas: Apple Music style moving aurora liquid gradient background."
+    "Sing-Along Mode: Reduces lead vocals for instant karaoke playback."
+  )
 }
+$json = $update | ConvertTo-Json -Depth 5
+$dest = Join-Path (Get-Location).Path "update.json"
+[System.IO.File]::WriteAllText($dest, $json, (New-Object System.Text.UTF8Encoding($false)))
+Get-Content $dest
