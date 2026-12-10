@@ -1,13 +1,15 @@
 {
-  "versionCode": 8,
-  "versionName": "2.8",
+  "versionCode": 9,
+  "versionName": "2.9",
   "date": "2026-12-10",
-  "apk": "https://github.com/Darkknight-knght/reso-updates/releases/download/v2.8/ResoMusic.apk",
-  "size": 6094861,
-  "sha256": "c63407da6e6b1fa832a90bebe31f13dd4f6a4e7e6653daf38b2ff8dc6807fa89",
+  "apk": "https://github.com/Darkknight-knght/reso-updates/releases/download/v2.9/ResoMusic.apk",
+  "size": 6124461,
+  "sha256": "YOUR_APK_SHA256_HASH_HERE",
   "minSdk": 26,
   "notes": [
-    "Controls where they belong: Sing-along, floating lyrics and quote stories beside lyrics; live speed and pitch under Sound effects → Tune; fluid canvas beside artwork.",
-    "A cleaner Now Playing: Removed the separate Player tools page and version link."
+    "Beat drop in lyric videos with smooth transitions and audio effects.",
+    "Gallery video background support (auto-trim and loop).",
+    "New visual filters (Moody, Warm film, Cold cyber, Vignette, Mono).",
+    "One-tap sharing to WhatsApp, Instagram, TikTok and Save to Gallery."
   ]
 }
