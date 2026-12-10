@@ -1,16 +1,13 @@
 {
-  "versionCode": 6,
-  "versionName": "2.7",
+  "versionCode": 8,
+  "versionName": "2.8",
   "date": "2026-12-10",
-  "apk": "https://github.com/Darkknight-knght/reso-updates/releases/download/v2.7/ResoMusic.apk",
-  "size": 6096386,
-  "sha256": "7fa1c29592b03f7df1bd20d82dbad0f4061125dab1bb7162baa124a42f54826a",
+  "apk": "https://github.com/Darkknight-knght/reso-updates/releases/download/v2.8/ResoMusic.apk",
+  "size": 6094861,
+  "sha256": "c63407da6e6b1fa832a90bebe31f13dd4f6a4e7e6653daf38b2ff8dc6807fa89",
   "minSdk": 26,
   "notes": [
-    "Lyric Quote Stories: Export 9:16 high-quality cards directly to WhatsApp & Instagram Stories.",
-    "Floating Lyrics: Real-time transparent floating lyrics widget over other apps.",
-    "Live Speed & Pitch: Interactive sliders (0.5x - 2.0x) directly in Now Playing.",
-    "Fluid Canvas: Apple Music style moving aurora liquid gradient background.",
-    "Sing-Along Mode: Reduces lead vocals for instant karaoke playback."
+    "Controls where they belong: Sing-along, floating lyrics and quote stories beside lyrics; live speed and pitch under Sound effects → Tune; fluid canvas beside artwork.",
+    "A cleaner Now Playing: Removed the separate Player tools page and version link."
   ]
 }
